@@ -1,4 +1,4 @@
 interface:
   display_name: "Flowing Light Design（流光デザイン）"
-  short_description: "Googleの新しいデザイン言語「Energy」を再現し、発光グラデーションでAIの状態を伝えるデザインをアプリ全体へ適用する"
+  short_description: "発光グラデーションでAIの状態を伝えるデザインを、アプリ全体へ（Compose／SwiftUI／Flutter／Web）"
   default_prompt: "$flowing-light-design-skill を使って、このアプリ全体に流光デザインを適用して。"
